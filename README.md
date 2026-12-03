@@ -46,6 +46,6 @@ $$\color{#F0F8FF}\textsf{thank you for reading!}$$
 
 <div align="center">
 
-  <p>🥭😈🌭boi 67 mang</p>
+  <p>LanaㅤfromㅤPokémonㅤSunㅤ&ㅤMoon</p>
 
 </div>
