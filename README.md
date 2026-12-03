@@ -1,8 +1,6 @@
 <details align="center">
   <summary>TrialㅤCaptain</summary>
 
-<br>
-
 $$\color{#E8F8FF}\textsf{A rod in hand, blue hair just like the tide}$$
 $$\color{#BCEBFF}\textsf{Beside the pools where quiet ripples glide}$$
 $$\color{#89DCFF}\textsf{In Brooklet Hill, beneath the shining sun}$$
@@ -33,15 +31,15 @@ $$\color{#1CC4B8}\textsf{i'm a minor and weirdos please don't interact with me.}
 $$\color{#00A896}\textsf{don't hit me with random items because}$$
 $$\color{#028090}\textsf{that's not cool dude! you can find at the club, dandy's}$$
 $$\color{#05668D}\textsf{world area near spawn, or}$$
-$$\color{#00509D}\textsf{I could be with @sorbetflakes near bakery}$$
-$$\color{#003F88}\textsf{or any spots. she has a roadrunner}$$
-$$\color{#00296B}\textsf{and a marvin the martian pony.}$$
+$$\color{#0077B6}\textsf{I could be with @sorbetflakes near bakery}$$
+$$\color{#90E0EF}\textsf{or any spots. she has a roadrunner}$$
+$$\color{#ADE8F4}\textsf{and a marvin the martian pony.}$$
 
 <br>
 
-$$\color{#72EFDD}\textsf{public chats are off, i chat in the party}$$
-$$\color{#2EC4B6}\textsf{with @sorbetflakes. will open if someone is talking to me}$$
-$$\color{#1D4E89}\textsf{thank you for reading!}$$
+$$\color{#CAF0F8}\textsf{public chats are off, i chat in the party}$$
+$$\color{#E0FAFF}\textsf{with @sorbetflakes. will open if someone is talking to me}$$
+$$\color{#F0F8FF}\textsf{thank you for reading!}$$
 
 </details>
 
