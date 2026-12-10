@@ -19,8 +19,8 @@ $$\color{#ADE8F4}\textsf{or any pt skin.}$$
 <br>
 
 $$\color{#4A5568}\textsf{public chats are off, i chat in the party}$$
-$$\color{#2D3748}\textsf{with @sorbetflakes. will open if someone is talking to me}$$
-$$\color{#1A202C}\textsf{thank you for reading!}$$
+$$\color{#4A5568}\textsf{with @sorbetflakes. will open if someone is talking to me}$$
+$$\color{#4A5568}\textsf{thank you for reading!}$$
 
 </details>
 
