@@ -1,9 +1,9 @@
 <details align="center">
-  <summary>TrialㅤCaptain</summary>
+  <summary>Zeraora</summary>
 
 <br>
 
-$$\color{#B2FFFA}\textsf{this is for ponytown. i preferred as kyan,}$$
+$$\color{#B2FFFA}\textsf{this is for ponytown! i preferred as kyan,}$$
 $$\color{#5CEBDF}\textsf{nicknames are fine and please use male pronouns on me.}$$
 $$\color{#1CC4B8}\textsf{i'm a minor and weirdos please don't interact with me.}$$
 
@@ -14,7 +14,7 @@ $$\color{#028090}\textsf{that's not cool dude! you can find at the club, dandy's
 $$\color{#05668D}\textsf{world area near spawn, or}$$
 $$\color{#0077B6}\textsf{I could be with @sorbetflakes near bakery}$$
 $$\color{#90E0EF}\textsf{or any spots. she has a roadrunner}$$
-$$\color{#ADE8F4}\textsf{and a marvin the martian pony.}$$
+$$\color{#ADE8F4}\textsf{or any pt skin.}$$
 
 <br>
 
@@ -27,6 +27,6 @@ $$\color{#F0F8FF}\textsf{thank you for reading!}$$
 
 <div align="center">
 
-  <p>LanaㅤfromㅤPokémonㅤSunㅤ&ㅤMoon</p>
+  <p>?</p>
 
 </div>
