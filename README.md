@@ -1,25 +1,6 @@
 <details align="center">
   <summary>TrialㅤCaptain</summary>
 
-$$\color{#E8F8FF}\textsf{A rod in hand, blue hair just like the tide}$$
-$$\color{#BCEBFF}\textsf{Beside the pools where quiet ripples glide}$$
-$$\color{#89DCFF}\textsf{In Brooklet Hill, beneath the shining sun}$$
-$$\color{#52C9FF}\textsf{The Water Captain’s trial has begun}$$
-
-<br>
-
-$$\color{#FFF3C4}\textsf{She speaks of beasts of huge and monstrous size}$$
-$$\color{#FDE38A}\textsf{With gentle smile and calm and quiet eyes}$$
-$$\color{#F5CE56}\textsf{Until the waters suddenly start to churn}$$
-$$\color{#E5B83B}\textsf{And giant shadows twist and dive and turn}$$
-
-<br>
-
-$$\color{#5CE1E6}\textsf{From tiny fins, a roaring school takes form}$$
-$$\color{#29B6D8}\textsf{A crashing, swirling, mighty ocean storm}$$
-$$\color{#008EB8}\textsf{Yet prove your strength and claim the glowing prize}$$
-$$\color{#006B99}\textsf{Waterium Z right before your eyes}$$
-
 <br>
 
 $$\color{#B2FFFA}\textsf{this is for ponytown. i preferred as kyan,}$$
